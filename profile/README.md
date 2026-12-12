@@ -21,12 +21,13 @@ Welcome to the official GitHub organization of the **International Society for t
 
 * **Journal of ISLCL: *Lingua Constructa***  
   Our official open-access journal featuring peer-reviewed articles, grammatical sketches, and research notes.
+[Available here](https://islcl.github.io/journal/)
 
 ---
 
 ## Links & Contact
 
-* **Official Website**: [https://github.io](https://example.com) *(Coming Soon)*
+* **Official Website**: [islcl.github.io](https://islcl.github.io)
 * **X**: [@islcl_conlang](https://x.com/islcl_conlang)
 * **Submissions & Inquiries**: Please open an issue in our public repositories or reach out via X.
 
