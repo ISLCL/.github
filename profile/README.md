@@ -26,7 +26,7 @@ Welcome to the official GitHub organization of the **International Society for t
 
 ## Links & Contact
 
-* **Official Website**: [https://github.io](example.com) *(Coming Soon)*
+* **Official Website**: [https://github.io](https://example.com) *(Coming Soon)*
 * **X**: [@islcl_conlang](https://x.com/islcl_conlang)
 * **Submissions & Inquiries**: Please open an issue in our public repositories or reach out via X.
 
